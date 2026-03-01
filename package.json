@@ -1,0 +1,17 @@
+{
+  "name": "btc-price-feeds",
+  "version": "1.0.0",
+  "description": "Simple BTC OHLC collectors for CF (poller) + Chainlink (ws) with hourly compression",
+  "main": "btc-feeds.js",
+  "scripts": {
+    "start": "node btc-feeds.js"
+  },
+  "dependencies": {
+    "@chainlink/data-streams-sdk": "^1.2.1",
+    "crypto": "^1.0.1",
+    "dotenv": "^17.3.1",
+    "node-fetch": "^3.3.2",
+    "ws": "^8.19.0"
+  },
+  "type": "module"
+}
